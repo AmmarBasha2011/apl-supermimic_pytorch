@@ -1,20 +1,20 @@
 {
-  "name": "supermimic_pytorch",
-  "package": "supermimic-pytorch",
-  "version": "1.0.0",
-  "title": "مكتبة supermimic_pytorch — مكتبة supermimic_pytorch للغة APL للغة APL",
-  "description": "مكتبة supermimic_pytorch للغة APL. كلمات عربية للغة APL تلف حزمة supermimic_pytorch.",
-  "entry": "supermimic_pytorch_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "supermimic-pytorch"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "supermimic_pytorch"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-supermimic_pytorch"
+ "name": "supermimic_pytorch",
+ "package": "supermimic-pytorch",
+ "version": "1.0.0",
+ "title": "مكتبة supermimic_pytorch للغة APL",
+ "description": "مكتبة supermimic_pytorch للغة APL. كلمات عربية للغة APL تلف حزمة supermimic_pytorch.",
+ "entry": "supermimic_pytorch_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "supermimic-pytorch"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "supermimic_pytorch"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-supermimic_pytorch"
 }
